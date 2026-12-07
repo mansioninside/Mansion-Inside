@@ -1,2 +1,2 @@
 # Mansion-Inside
-Mansion Inside explores celebrity mansions, home design, and home decor. Discover luxury properties, stunning architecture, stylish interiors, and creative ideas for beautiful living spaces.
+Mansion Inside is your destination for exploring celebrity mansions, luxury real estate, modern home design, and stylish home decor. Discover impressive celebrity properties, beautiful architecture, creative interior designs, decorating ideas, and inspiration for elegant living spaces. Explore more at https://mansioninside.com/
